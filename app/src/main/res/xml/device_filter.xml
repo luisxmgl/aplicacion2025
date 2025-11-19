@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Arduino UNO R3 oficial (ATmega16U2) -->
+    <usb-device vendor-id="9025" product-id="67" />
+
+    <!-- Clones con chip CH340 -->
+    <usb-device vendor-id="6790" product-id="29987" />
+    <usb-device vendor-id="1A86" product-id="7523" />
+</resources>

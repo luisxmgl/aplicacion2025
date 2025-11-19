@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Texto de distancia -->
+    <TextView
+        android:id="@+id/textViewDistancia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Distancia: -- cm"
+        android:textSize="18sp"
+        android:padding="8dp" />
+
+    <!-- Texto raw recibido -->
+    <TextView
+        android:id="@+id/textViewRaw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recibido: "
+        android:textSize="16sp"
+        android:padding="8dp" />
+
+    <!-- Botón editar contraseña -->
+    <Button
+        android:id="@+id/btnEditarPass"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Editar contraseña" />
+
+    <!-- Botón eliminar usuario -->
+    <Button
+        android:id="@+id/btnEliminarUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Eliminar usuario" />
+
+    <!-- Campo para ingresar usuario a eliminar -->
+    <EditText
+        android:id="@+id/editEliminarUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Usuario a eliminar" />
+
+    <!-- 📜 Área scrollable para usuarios -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:fillViewport="true"
+        android:background="#EEEEEE"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/textViewUsuarios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Usuarios registrados:"
+            android:textSize="14sp" />
+    </ScrollView>
+
+    <!-- 🔔 Botón alarma manual -->
+    <Button
+        android:id="@+id/btnAlarmaManual"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Alarma manual (mantener presionado)" />
+
+    <!-- 🔙 Botón volver al login -->
+    <Button
+        android:id="@+id/btnVolverLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Volver al login" />
+
+</LinearLayout>

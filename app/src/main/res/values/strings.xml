@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la aplicación -->
+    <string name="app_name">AppFinal</string>
+
+    <!-- Textos de la interfaz -->
+    <string name="distancia_label">Distancia: -- cm</string>
+    <string name="button_on">ON</string>
+    <string name="button_off">OFF</string>
+    <string name="button_buzzer_on">BUZZER ON</string>
+    <string name="button_buzzer_off">BUZZER OFF</string>
+</resources>
